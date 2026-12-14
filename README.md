@@ -77,3 +77,6 @@ The application facilitates data extraction; it does not independently verify th
 - **R Shiny:** Interactive web application.
 - **Tabula:** PDF table extraction.
 - **tabulizer:** R interface for Tabula.
+
+- Acknowledgements
+This project builds on the work of the Tabula and rOpenSci teams and uses data from resources associated with the Natural Resource Governance Institute (NRGI).
